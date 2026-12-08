@@ -1,4 +1,7 @@
 <div align="center">
+<a href="https://taintlessphone.com/?utm_source=github&utm_medium=readme&utm_campaign=uz_autoshot">
+  <img src="taintless-banner.png" alt="Taintless Phone: a FiveM phone script for QBX, QBCore, ESX and standalone servers" width="100%">
+</a>
 
 # uz_AutoShot
 
